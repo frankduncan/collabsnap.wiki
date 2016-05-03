@@ -2,18 +2,18 @@
 Each milestone is made up of the commit messages leading up to it.  Any commit that doesn't match a milestone item should either not exist, be bundled with one that does, or necessitate a change in the milestone list.
 
 ## 0.0 - A message gets sent and received
-[ ] Initialize project
-[ ] Simple java http server
-[ ] Snap library set up
-[ ] Travis enabled (this may not get done)
-[ ] Message sent to server via snap program
-[ ] Polling snap program
-[ ] Message received from server to snap, creating sprite
+* [ ] Initialize project
+* [ ] Simple java http server
+* [ ] Snap library set up
+* [ ] Travis enabled (this may not get done)
+* [ ] Message sent to server via snap program
+* [ ] Polling snap program
+* [ ] Message received from server to snap, creating sprite
 
 ## 0.1 - A sprite gets sent and received
-[ ] Sprite serialization
-[ ] Sprite deserialization
-[ ] Sprite send and receive
+* [ ] Sprite serialization
+* [ ] Sprite deserialization
+* [ ] Sprite send and receive
 
 ## 0.2 - Conditional sending
 ## 0.3 - Conditional receiving
