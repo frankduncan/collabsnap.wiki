@@ -2,7 +2,7 @@
 Each milestone is made up of the commit messages leading up to it.  Any commit that doesn't match a milestone item should either not exist, be bundled with one that does, or necessitate a change in the milestone list.
 
 ## 0.0 - A message gets sent and received
-* [ ] Initialize project
+ [ ] Initialize project
 * [ ] Simple java http server
 * [ ] Snap library set up
 * [ ] Travis enabled (this may not get done)
