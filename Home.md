@@ -2,4 +2,5 @@ CollabSNAP is an experimental implementation of a library to share SNAP sprites 
 
 Check out:
 
-* [[Milestones]] - Milestones
+* [[Milestones]]
+* [[Architecture]]
