@@ -2,11 +2,11 @@
 Each milestone is made up of the commit messages leading up to it.  Any commit that doesn't match a milestone item should either not exist, be bundled with one that does, or necessitate a change in the milestone list.
 
 ## 0.0 - A message gets sent and received
-* [ ] Initialize project
-* [ ] Simple java http server
-* [ ] Snap library set up
-* [ ] Travis enabled (this may not get done)
-* [ ] Message sent to server via snap program
+* [x] Initialize project - [a90f0de](http://github.com/frankduncan/collabsnap/commit/a90f0de)
+* [x] Simple java http server - [58280a8](http://github.com/frankduncan/collabsnap/commit/58280a8)
+* [ ] Snap served from jetty server
+* [ ] Snap initial test block with instructions
+* [ ] Message sent to server via snap block
 * [ ] Polling snap program
 * [ ] Message received from server to snap, creating sprite
 
