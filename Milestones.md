@@ -5,7 +5,7 @@ Each milestone is made up of the commit messages leading up to it.  Any commit t
 * [x] Initialize project - [a90f0de](http://github.com/frankduncan/collabsnap/commit/a90f0de)
 * [x] Simple java http server - [58280a8](http://github.com/frankduncan/collabsnap/commit/58280a8)
 * [x] Snap served from jetty server - [c11fb28](http://github.com/frankduncan/collabsnap/commit/c11fb28)
-* [ ] Snap initial test block with instructions
+* [x] Snap initial test block with instructions - [10591ed](http://github.com/frankduncan/collabsnap/commit/10591ed)
 * [ ] Message sent to server via snap block
 * [ ] Polling snap program
 * [ ] Message received from server to snap, creating sprite
