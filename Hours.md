@@ -1,0 +1,10 @@
+This is a simple log of the hours spent on collabsnap.
+
+June 2016:
+
+* June 26 - 1h - Java server setup
+
+May 2016:
+
+* May 14 - 3h - Snap project research and reading
+* May 3 - 2h - Initial meeting, Project setup, initial design 
