@@ -2,6 +2,8 @@ This is a simple log of the hours spent on collabsnap.
 
 June 2016:
 
+* June 27 - 1h - Getting running on a server for demoing
+* June 26 - 1h - Initial test block and project set up
 * June 26 - 1h - Java server setup
 
 May 2016:
