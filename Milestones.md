@@ -6,8 +6,8 @@ Each milestone is made up of the commit messages leading up to it.  Any commit t
 * [x] Simple java http server - [58280a8](http://github.com/frankduncan/collabsnap/commit/58280a8)
 * [x] Snap served from jetty server - [c11fb28](http://github.com/frankduncan/collabsnap/commit/c11fb28)
 * [x] Snap initial test block with instructions - [10591ed](http://github.com/frankduncan/collabsnap/commit/10591ed)
-* [ ] Message sent to server via snap block
-* [ ] Polling snap program
+* [x] Message sent to server via snap block - [e75deac](http://github.com/frankduncan/collabsnap/commit/e75deac)
+* [x] Polling snap program - [c69be24](http://github.com/frankduncan/collabsnap/commit/c69be24)
 * [ ] Message received from server to snap, creating sprite
 
 ## 0.1 - A sprite gets sent and received
