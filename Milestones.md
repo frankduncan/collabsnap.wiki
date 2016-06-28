@@ -1,14 +1,7 @@
 # Milestones
 Each milestone is made up of the commit messages leading up to it.  Any commit that doesn't match a milestone item should either not exist, be bundled with one that does, or necessitate a change in the milestone list.
 
-## 0.0 - A message gets sent and received
-* [x] Initialize project - [a90f0de](http://github.com/frankduncan/collabsnap/commit/a90f0de)
-* [x] Simple java http server - [58280a8](http://github.com/frankduncan/collabsnap/commit/58280a8)
-* [x] Snap served from jetty server - [c11fb28](http://github.com/frankduncan/collabsnap/commit/c11fb28)
-* [x] Snap initial test block with instructions - [10591ed](http://github.com/frankduncan/collabsnap/commit/10591ed)
-* [x] Message sent to server via snap block - [e75deac](http://github.com/frankduncan/collabsnap/commit/e75deac)
-* [x] Polling snap program - [c69be24](http://github.com/frankduncan/collabsnap/commit/c69be24)
-* [x] Message received from server to snap, creating sprite - [9f482fc](http://github.com/frankduncan/collabsnap/commit/9f482fc)
+
 
 ## 0.1 - A sprite gets sent and received
 * [ ] Sprite serialization
@@ -24,3 +17,14 @@ Each milestone is made up of the commit messages leading up to it.  Any commit t
 ## 0.7 - Error handling and logging
 ## 1.0 - Prototype complete
 ## 1.1 - Browser only server
+
+# Changelog
+
+## [0.0 - Initial release](https://github.com/frankduncan/collabsnap/releases/tag/v0.0)
+* [x] Initialize project - [a90f0de](http://github.com/frankduncan/collabsnap/commit/a90f0de)
+* [x] Simple java http server - [58280a8](http://github.com/frankduncan/collabsnap/commit/58280a8)
+* [x] Snap served from jetty server - [c11fb28](http://github.com/frankduncan/collabsnap/commit/c11fb28)
+* [x] Snap initial test block with instructions - [10591ed](http://github.com/frankduncan/collabsnap/commit/10591ed)
+* [x] Message sent to server via snap block - [e75deac](http://github.com/frankduncan/collabsnap/commit/e75deac)
+* [x] Polling snap program - [c69be24](http://github.com/frankduncan/collabsnap/commit/c69be24)
+* [x] Message received from server to snap, creating sprite - [9f482fc](http://github.com/frankduncan/collabsnap/commit/9f482fc)
