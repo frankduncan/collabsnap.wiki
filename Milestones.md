@@ -1,13 +1,12 @@
 # Milestones
 Each milestone is made up of the commit messages leading up to it.  Any commit that doesn't match a milestone item should either not exist, be bundled with one that does, or necessitate a change in the milestone list.
 
-
-
 ## 0.1 - A sprite gets sent and received
 * [ ] Sprite serialization
 * [ ] Sprite deserialization
 * [ ] Sprite gets "flag pressed" call after deserialization
 * [ ] Sprite send and receive
+* [ ] Distributable war created for release
 
 ## 0.2 - Conditional sending
 ## 0.3 - Conditional receiving
