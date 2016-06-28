@@ -20,7 +20,7 @@ Each milestone is made up of the commit messages leading up to it.  Any commit t
 
 # Changelog
 
-## [0.0 - Initial release](https://github.com/frankduncan/collabsnap/releases/tag/v0.0)
+## [0.0 - Initial release](https://github.com/frankduncan/collabsnap/releases/tag/0.0)
 * [x] Initialize project - [a90f0de](http://github.com/frankduncan/collabsnap/commit/a90f0de)
 * [x] Simple java http server - [58280a8](http://github.com/frankduncan/collabsnap/commit/58280a8)
 * [x] Snap served from jetty server - [c11fb28](http://github.com/frankduncan/collabsnap/commit/c11fb28)
