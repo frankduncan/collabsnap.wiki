@@ -8,7 +8,7 @@ Each milestone is made up of the commit messages leading up to it.  Any commit t
 * [x] Snap initial test block with instructions - [10591ed](http://github.com/frankduncan/collabsnap/commit/10591ed)
 * [x] Message sent to server via snap block - [e75deac](http://github.com/frankduncan/collabsnap/commit/e75deac)
 * [x] Polling snap program - [c69be24](http://github.com/frankduncan/collabsnap/commit/c69be24)
-* [ ] Message received from server to snap, creating sprite
+* [x] Message received from server to snap, creating sprite - [9f482fc](http://github.com/frankduncan/collabsnap/commit/9f482fc)
 
 ## 0.1 - A sprite gets sent and received
 * [ ] Sprite serialization
