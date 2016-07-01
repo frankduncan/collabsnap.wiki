@@ -2,7 +2,7 @@ This is a simple log of the hours spent on collabsnap.
 
 July 2016:
 
-* July 1 - 1.5h - Sprite serialization and server send working
+* July 1 - 2h - Sprite serialization and server send working
 
 June 2016:
 
