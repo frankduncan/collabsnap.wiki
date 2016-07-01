@@ -3,6 +3,8 @@ Each milestone is made up of the commit messages leading up to it.  Any commit t
 
 ## 0.1 - A sprite gets sent and received
 * [ ] Sprite serialization
+* [ ] Serialized sprite gets sent to server
+* [ ] Serialized sprite gets sent to client
 * [ ] Sprite deserialization
 * [ ] Sprite gets "flag pressed" call after deserialization
 * [ ] Sprite send and receive
