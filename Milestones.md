@@ -6,7 +6,7 @@ Each milestone is made up of the commit messages leading up to it.  Any commit t
 * [ ] Sprite deserialization
 * [ ] Sprite gets "flag pressed" call after deserialization
 * [ ] Sprite send and receive
-* [ ] Distributable war created for release
+* [ ] Distributable war created for release (also put blocks xml up on releases page)
 
 ## 0.2 - Conditional sending
 ## 0.3 - Conditional receiving
