@@ -2,8 +2,8 @@
 Each milestone is made up of the commit messages leading up to it.  Any commit that doesn't match a milestone item should either not exist, be bundled with one that does, or necessitate a change in the milestone list.
 
 ## 0.1 - A sprite gets sent and received
-* [ ] Sprite serialization
-* [ ] Serialized sprite gets sent to server
+* [ ] Sprite serialization - [0b8d16a](http://github.com/frankduncan/collabsnap/commit/0b8d16a)
+* [ ] Serialized sprite gets sent to server - [560e455](http://github.com/frankduncan/collabsnap/commit/560e455)
 * [ ] Serialized sprite gets sent to client
 * [ ] Sprite deserialization
 * [ ] Sprite gets "flag pressed" call after deserialization
