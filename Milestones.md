@@ -7,7 +7,7 @@ Each milestone is made up of the commit messages leading up to it.  Any commit t
 * [x] Serialized sprite gets sent to client - [3a6af1f](http://github.com/frankduncan/collabsnap/commit/3a6af1f)
 * [x] Sprite deserialization - [73ea4f4](http://github.com/frankduncan/collabsnap/commit/73ea4f4)
 * [x] Sprite gets "flag pressed" call after deserialization - [264ee48](http://github.com/frankduncan/collabsnap/commit/264ee48)
-* [ ] Distributable war created for release (also put blocks xml up on releases page)
+* [x] Distributable war created for release - [c756040](http://github.com/frankduncan/collabsnap/commit/c756040)
 
 ## 0.2 - Conditional sending
 ## 0.3 - Conditional receiving
