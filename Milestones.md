@@ -1,14 +1,6 @@
 # Milestones
 Each milestone is made up of the commit messages leading up to it.  Any commit that doesn't match a milestone item should either not exist, be bundled with one that does, or necessitate a change in the milestone list.
 
-## 0.1 - A sprite gets sent and received
-* [x] Sprite serialization - [0b8d16a](http://github.com/frankduncan/collabsnap/commit/0b8d16a)
-* [x] Serialized sprite gets sent to server - [560e455](http://github.com/frankduncan/collabsnap/commit/560e455)
-* [x] Serialized sprite gets sent to client - [3a6af1f](http://github.com/frankduncan/collabsnap/commit/3a6af1f)
-* [x] Sprite deserialization - [73ea4f4](http://github.com/frankduncan/collabsnap/commit/73ea4f4)
-* [x] Sprite gets "flag pressed" call after deserialization - [264ee48](http://github.com/frankduncan/collabsnap/commit/264ee48)
-* [x] Distributable war created for release - [c756040](http://github.com/frankduncan/collabsnap/commit/c756040)
-
 ## 0.2 - Conditional sending
 ## 0.3 - Conditional receiving
 ## 0.4 - Example of simple distributed topographical SNAP
@@ -19,6 +11,14 @@ Each milestone is made up of the commit messages leading up to it.  Any commit t
 ## 1.1 - Browser only server
 
 # Changelog
+
+## [0.1 - A sprite gets sent and received](https://github.com/frankduncan/collabsnap/releases/tag/0.1)
+* [x] Sprite serialization - [0b8d16a](http://github.com/frankduncan/collabsnap/commit/0b8d16a)
+* [x] Serialized sprite gets sent to server - [560e455](http://github.com/frankduncan/collabsnap/commit/560e455)
+* [x] Serialized sprite gets sent to client - [3a6af1f](http://github.com/frankduncan/collabsnap/commit/3a6af1f)
+* [x] Sprite deserialization - [73ea4f4](http://github.com/frankduncan/collabsnap/commit/73ea4f4)
+* [x] Sprite gets "flag pressed" call after deserialization - [264ee48](http://github.com/frankduncan/collabsnap/commit/264ee48)
+* [x] Distributable war created for release - [7eddafe](http://github.com/frankduncan/collabsnap/commit/7eddafe)
 
 ## [0.0 - Initial release](https://github.com/frankduncan/collabsnap/releases/tag/0.0)
 * [x] Initialize project - [a90f0de](http://github.com/frankduncan/collabsnap/commit/a90f0de)
