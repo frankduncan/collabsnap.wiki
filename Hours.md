@@ -2,6 +2,7 @@ This is a simple log of the hours spent on collabsnap.
 
 July 2016:
 
+* July 3 - 1.5h - Planning meeting, further investigation
 * July 1 - 1h - Export to war, publish, email, etc.
 * July 1 - 1h - Activate flag hat blocks on de-serialized sprites
 * July 1 - 2h - Sprite de-serialization and server receive working
