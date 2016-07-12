@@ -2,6 +2,9 @@ This is a simple log of the hours spent on collabsnap.
 
 July 2016:
 
+* July 12 - 2h - Filter query - part 1
+* July 11 - 2h - Add sprite as clone or sprite
+* July 9 - 1h - Add collabsnap send myself to server
 * July 3 - 1.5h - Planning meeting, further investigation
 * July 1 - 1h - Export to war, publish, email, etc.
 * July 1 - 1h - Activate flag hat blocks on de-serialized sprites
