@@ -2,6 +2,7 @@ This is a simple log of the hours spent on collabsnap.
 
 July 2016:
 
+* July 15 - 2h - Planning meeting, including Jens
 * July 14 - 4h - Complete 0.2, sprites going back and forth between models.
 * July 12 - 2h - Filter query - part 1
 * July 11 - 2h - Add sprite as clone or sprite
