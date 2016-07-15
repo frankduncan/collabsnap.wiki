@@ -1,12 +1,6 @@
 # Milestones
 Each milestone is made up of the commit messages leading up to it.  Any commit that doesn't match a milestone item should either not exist, be bundled with one that does, or necessitate a change in the milestone list.
 
-## 0.2 - Two breed collaborative model
-* [x] Add collabsnap-send-myself-to-server - [d654c12](http://github.com/frankduncan/collabsnap/commit/d654c12)
-* [x] Add sprite as clone or sprite - [76bccce](http://github.com/frankduncan/collabsnap/commit/76bccce)
-* [x] Conditional receiving based on an attribute - [a3ced1a](http://github.com/frankduncan/collabsnap/commit/a3ced1a)
-* [x] Create lightdark example for clone sending - [5066235](http://github.com/frankduncan/collabsnap/commit/5066235)
-
 ## 0.3 - Conditional sending
 ## 0.4 - Conditional receiving
 ## 0.5 - Example of simple distributed topographical SNAP
@@ -17,6 +11,13 @@ Each milestone is made up of the commit messages leading up to it.  Any commit t
 ## 1.1 - Browser only server
 
 # Changelog
+
+## [0.2 - Two breed collaborative model](https://github.com/frankduncan/collabsnap/releases/tag/0.2)
+* [x] Add collabsnap-send-myself-to-server - [d654c12](http://github.com/frankduncan/collabsnap/commit/d654c12)
+* [x] Add sprite as clone or sprite - [76bccce](http://github.com/frankduncan/collabsnap/commit/76bccce)
+* [x] Conditional receiving based on an attribute - [a3ced1a](http://github.com/frankduncan/collabsnap/commit/a3ced1a)
+* [x] Create lightdark example for clone sending - [5066235](http://github.com/frankduncan/collabsnap/commit/5066235)
+* [x] First pass collaborative model - [c8d35ca](http://github.com/frankduncan/collabsnap/commit/c8d35ca)
 
 ## [0.1 - A sprite gets sent and received](https://github.com/frankduncan/collabsnap/releases/tag/0.1)
 * [x] Sprite serialization - [0b8d16a](http://github.com/frankduncan/collabsnap/commit/0b8d16a)
