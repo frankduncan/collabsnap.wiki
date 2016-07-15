@@ -2,9 +2,10 @@
 Each milestone is made up of the commit messages leading up to it.  Any commit that doesn't match a milestone item should either not exist, be bundled with one that does, or necessitate a change in the milestone list.
 
 ## 0.2 - Two breed collaborative model
-* [ ] collabsnap-send-myself block
-* [ ] conditional receiving based on an attribute
-* [ ] Clone sending
+* [x] Add collabsnap-send-myself-to-server - [d654c12](http://github.com/frankduncan/collabsnap/commit/d654c12)
+* [x] Add sprite as clone or sprite - [76bccce](http://github.com/frankduncan/collabsnap/commit/76bccce)
+* [x] Conditional receiving based on an attribute - [a3ced1a](http://github.com/frankduncan/collabsnap/commit/a3ced1a)
+* [x] Create lightdark example for clone sending - [5066235](http://github.com/frankduncan/collabsnap/commit/5066235)
 
 ## 0.3 - Conditional sending
 ## 0.4 - Conditional receiving
