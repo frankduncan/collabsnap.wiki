@@ -1,5 +1,8 @@
 This is a simple log of the hours spent on collabsnap.
 
+September 2016:
+* September 2 - 1h - Planning session for next versions
+
 July 2016:
 
 * July 15 - 2h - Planning meeting, including Jens
