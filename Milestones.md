@@ -1,10 +1,28 @@
 # Milestones
 Each milestone is made up of the commit messages leading up to it.  Any commit that doesn't match a milestone item should either not exist, be bundled with one that does, or necessitate a change in the milestone list.
 
-## 0.3 - Example of simple distributed topographical SNAP
-## 0.4 - Client/Server architecture via models
-## 0.5 - Example of client/server architecture
-## 0.6 - Error handling and logging
+## 0.3 Activities on server part 1
+* [ ] In-memory database of activities with simple object jump persistence
+* [ ] Admin page for update of activies
+* [ ] Add roles to activities, with correlating snap files, stored on server
+* [ ] Landing page with dropdowns for activities, group (dropdown or new group), and roles that redirects
+* [ ] /<activityname>/<group>?role=<role> page loads up correct snap file
+
+## 0.4 Activites on server part 2
+* [ ] collabsnap library aware of activity, group and role
+* [ ] collabsnap library aware of a unique id for this instance
+* [ ] group messages create group on server if none exist
+* [ ] server sends messages only within activity/group
+* [ ] groups die after 24 hours of inactivity
+* [ ] lightdark on server
+
+## 0.5 Activities on server - tracked variables
+* [ ] server tracks variables with id/activity/group/role
+
+## 0.6 - Example of simple distributed topographical SNAP
+## 0.7 - Client/Server architecture via models
+## 0.8 - Example of client/server architecture
+## 0.9 - Error handling and logging
 ## 1.0 - Prototype complete
 ## 1.1 - Browser only server
 
