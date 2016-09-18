@@ -16,8 +16,12 @@ Each milestone is made up of the commit messages leading up to it.  Any commit t
 * [ ] groups die after 24 hours of inactivity
 * [ ] lightdark on server
 
-## 0.5 Activities on server - tracked variables
+## 0.5 Leader/Follower models
+* [ ] tiled lightdark on server - geographic multimodel first pass (no recovery from drops)
+* [ ] tiled lightdark - recovery from participants coming and going
+* [ ] tiled lightdark - recovery of leader
 * [ ] server tracks variables with id/activity/group/role
+* [ ] tiled lightdark - leader watches variables tracked on server
 
 ## 0.6 - Example of simple distributed topographical SNAP
 ## 0.7 - Client/Server architecture via models
