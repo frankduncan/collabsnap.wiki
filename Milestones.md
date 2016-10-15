@@ -2,7 +2,7 @@
 Each milestone is made up of the commit messages leading up to it.  Any commit that doesn't match a milestone item should either not exist, be bundled with one that does, or necessitate a change in the milestone list.
 
 ## 0.3 Activities on server part 1
-* [ ] In-memory database of activities with simple object jump persistence
+* [ ] In-memory database of activities with simple object dump persistence
 * [ ] Admin page for update of activies
 * [ ] Add roles to activities, with correlating snap files, stored on server
 * [ ] Landing page with dropdowns for activities, group (dropdown or new group), and roles that redirects
