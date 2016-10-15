@@ -1,5 +1,8 @@
 This is a simple log of the hours spent on collabsnap.
 
+October 2016:
+* October 15 - 1h - In-memory database of activities with simple object dump persistence
+
 September 2016:
 * September 2 - 1h - Planning session for next versions
 
