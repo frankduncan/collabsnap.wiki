@@ -31,6 +31,12 @@ Each milestone is made up of the commit messages leading up to it.  Any commit t
 ## 1.1 - Browser only server
 
 # Changelog
+## [0.3 Activities on server part 1](https://github.com/frankduncan/collabsnap/releases/tag/0.3)
+* [x] In-memory database of activities with simple object dump persistence - [cc9f551](http://github.com/frankduncan/collabsnap/commit/cc9f551)
+* [x] Admin page for update of activies - [93e0dba](http://github.com/frankduncan/collabsnap/commit/93e0dba)
+* [x] Add roles to activities, with correlating snap files, stored on server - [5c96672](http://github.com/frankduncan/collabsnap/commit/5c96672)
+* [x] Landing page with dropdowns for activities, group (dropdown or new group), and roles that redirects - [b7f9804](http://github.com/frankduncan/collabsnap/commit/b7f9804)
+* [x] /\<activityname\>/\<group\>?role=\<role\> page loads up correct snap file - [160b5d8](http://github.com/frankduncan/collabsnap/commit/160b5d8)
 
 ## [0.2 - Two breed collaborative model](https://github.com/frankduncan/collabsnap/releases/tag/0.2)
 * [x] Add collabsnap-send-myself-to-server - [d654c12](http://github.com/frankduncan/collabsnap/commit/d654c12)
