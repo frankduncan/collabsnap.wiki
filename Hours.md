@@ -1,6 +1,10 @@
 This is a simple log of the hours spent on collabsnap.
 
 October 2016:
+* October 30 - 3h - /\<activityname\>/\<group\>?role=\<role\> page loads up correct snap file
+* October 29 - 3h - Landing page with dropdowns for activities, group (dropdown or new group), and roles that redirects
+* October 29 - 4h - Add roles to activities, with correlating snap files, stored on server
+* October 29 - 3h - Admin page for update of activities
 * October 15 - 1h - In-memory database of activities with simple object dump persistence
 
 September 2016:
