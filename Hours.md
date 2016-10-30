@@ -1,6 +1,7 @@
 This is a simple log of the hours spent on collabsnap.
 
 October 2016:
+* October 30 - 1h - Followup conversation
 * October 30 - 3h - /\<activityname\>/\<group\>?role=\<role\> page loads up correct snap file
 * October 29 - 3h - Landing page with dropdowns for activities, group (dropdown or new group), and roles that redirects
 * October 29 - 4h - Add roles to activities, with correlating snap files, stored on server
