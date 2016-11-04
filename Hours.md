@@ -1,5 +1,8 @@
 This is a simple log of the hours spent on collabsnap.
 
+November 2016:
+* November 4 - 1h - Split message queue out of servlet into groups - part 1
+
 October 2016:
 * October 30 - 1h - Followup conversation
 * October 30 - 3h - /\<activityname\>/\<group\>?role=\<role\> page loads up correct snap file
