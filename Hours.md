@@ -1,6 +1,7 @@
 This is a simple log of the hours spent on collabsnap.
 
 November 2016:
+* November 5 - 1h - groups die after 24 hours of inactivity
 * November 5 - 1h - collabsnap library aware of a unique id for this instance
 * November 4 - 2h - collabsnap library aware of activity and group
 * November 4 - 2h - Split message queue out of servlet into groups
