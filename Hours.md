@@ -1,7 +1,7 @@
 This is a simple log of the hours spent on collabsnap.
 
 November 2016:
-* November 4 - 1h - Split message queue out of servlet into groups - part 1
+* November 4 - 2h - Split message queue out of servlet into groups
 
 October 2016:
 * October 30 - 1h - Followup conversation
