@@ -2,11 +2,12 @@
 Each milestone is made up of the commit messages leading up to it.  Any commit that doesn't match a milestone item should either not exist, be bundled with one that does, or necessitate a change in the milestone list.
 
 ## 0.4 Activites on server part 2
-* [ ] collabsnap library aware of activity, group and role
-* [ ] collabsnap library aware of a unique id for this instance
-* [ ] group messages create group on server if none exist
-* [ ] server sends messages only within activity/group
+* [x] Split message queue out of servlet into groups - [eb72ad6](http://github.com/frankduncan/collabsnap/commit/eb72ad6)
+* [x] collabsnap library aware of activity and group - [11455c1 ](http://github.com/frankduncan/collabsnap/commit/11455c1)
+* [x] collabsnap library aware of a unique id for this instance - [f90fbc7 ](http://github.com/frankduncan/collabsnap/commit/f90fbc7)
 * [ ] groups die after 24 hours of inactivity
+* [ ] allow empty snap file for roles
+* [ ] replace snap files in activities
 * [ ] lightdark on server
 
 ## 0.5 Leader/Follower models
