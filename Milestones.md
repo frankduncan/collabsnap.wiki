@@ -5,7 +5,7 @@ Each milestone is made up of the commit messages leading up to it.  Any commit t
 * [x] Split message queue out of servlet into groups - [eb72ad6](http://github.com/frankduncan/collabsnap/commit/eb72ad6)
 * [x] collabsnap library aware of activity and group - [11455c1 ](http://github.com/frankduncan/collabsnap/commit/11455c1)
 * [x] collabsnap library aware of a unique id for this instance - [f90fbc7 ](http://github.com/frankduncan/collabsnap/commit/f90fbc7)
-* [ ] groups die after 24 hours of inactivity
+* [x] groups die after 24 hours of inactivity - [ac2869d ](http://github.com/frankduncan/collabsnap/commit/ac2869d)
 * [ ] allow empty snap file for roles
 * [ ] replace snap files in activities
 * [ ] lightdark on server
