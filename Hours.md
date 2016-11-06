@@ -1,7 +1,7 @@
 This is a simple log of the hours spent on collabsnap.
 
 November 2016:
-* November 5 - .5h - replace snap files in activities
+* November 5 - 1h - replace snap files in activities, release, push
 * November 5 - 1h - allow empty snap file for roles
 * November 5 - 1h - groups die after 24 hours of inactivity
 * November 5 - 1h - collabsnap library aware of a unique id for this instance
