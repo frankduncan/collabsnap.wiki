@@ -1,15 +1,6 @@
 # Milestones
 Each milestone is made up of the commit messages leading up to it.  Any commit that doesn't match a milestone item should either not exist, be bundled with one that does, or necessitate a change in the milestone list.
 
-## 0.4 Activites on server part 2
-* [x] Split message queue out of servlet into groups - [eb72ad6](http://github.com/frankduncan/collabsnap/commit/eb72ad6)
-* [x] collabsnap library aware of activity and group - [11455c1 ](http://github.com/frankduncan/collabsnap/commit/11455c1)
-* [x] collabsnap library aware of a unique id for this instance - [f90fbc7 ](http://github.com/frankduncan/collabsnap/commit/f90fbc7)
-* [x] groups die after 24 hours of inactivity - [ac2869d ](http://github.com/frankduncan/collabsnap/commit/ac2869d)
-* [ ] allow empty snap file for roles
-* [ ] replace snap files in activities
-* [ ] lightdark on server
-
 ## 0.5 Leader/Follower models
 * [ ] tiled lightdark on server - geographic multimodel first pass (no recovery from drops)
 * [ ] tiled lightdark - recovery from participants coming and going
@@ -25,6 +16,15 @@ Each milestone is made up of the commit messages leading up to it.  Any commit t
 ## 1.1 - Browser only server
 
 # Changelog
+
+## [0.4 Activites on server part 2](https://github.com/frankduncan/collabsnap/releases/tag/0.3)
+* [x] Split message queue out of servlet into groups - [eb72ad6](http://github.com/frankduncan/collabsnap/commit/eb72ad6)
+* [x] collabsnap library aware of activity and group - [11455c1 ](http://github.com/frankduncan/collabsnap/commit/11455c1)
+* [x] collabsnap library aware of a unique id for this instance - [f90fbc7 ](http://github.com/frankduncan/collabsnap/commit/f90fbc7)
+* [x] groups die after 24 hours of inactivity - [ac2869d](http://github.com/frankduncan/collabsnap/commit/ac2869d)
+* [x] allow empty snap file for roles - [0952cd3](http://github.com/frankduncan/collabsnap/commit/0952cd3)
+* [x] replace snap files in activities - [3a082e8](http://github.com/frankduncan/collabsnap/commit/3a082e8)
+
 ## [0.3 Activities on server part 1](https://github.com/frankduncan/collabsnap/releases/tag/0.3)
 * [x] In-memory database of activities with simple object dump persistence - [cc9f551](http://github.com/frankduncan/collabsnap/commit/cc9f551)
 * [x] Admin page for update of activies - [93e0dba](http://github.com/frankduncan/collabsnap/commit/93e0dba)
