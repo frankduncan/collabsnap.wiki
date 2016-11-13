@@ -1,6 +1,7 @@
 This is a simple log of the hours spent on collabsnap.
 
 November 2016:
+* November 5 - 1h - server message passing - polling can filter on message key
 * November 5 - 2h - server message passing - simple string messages, key and value
 * November 5 - 2h - tiled lightdark on server - server with tiles with three states
 * November 5 - 4h - Phase next design, random testing
