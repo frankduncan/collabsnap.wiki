@@ -7,7 +7,6 @@ Each milestone is made up of the commit messages leading up to it.  Any commit t
 * [ ] server message passing - polling can filter on message key
 * [ ] tiled lightdark on server - tile participant registers self with server via message
 * [ ] tiled lightdark on server - server assigns participant to tile, random color chosen
-* [ ] server message passing - simple string messages with destination
 * [ ] tiled lightdark on server - informs tile participant of color
 * [ ] tiled lightdark on server - wander clone sent to tile currently over
 * [ ] tiled lightdark on server - wander clone not sent if tile currently over is unassigned to a participant (error message pops up)
