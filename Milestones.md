@@ -5,6 +5,7 @@ Each milestone is made up of the commit messages leading up to it.  Any commit t
 * [ ] tiled lightdark on server - server with tiles with three states
 * [ ] server message passing - simple string messages, key and value
 * [ ] server message passing - polling can filter on message key
+* [ ] collabsnap library - poll takes list of filter/handler pairs, filters on client too
 * [ ] tiled lightdark on server - tile participant registers self with server via message
 * [ ] tiled lightdark on server - server assigns participant to tile, random color chosen
 * [ ] server message passing - simple string messages with destination
