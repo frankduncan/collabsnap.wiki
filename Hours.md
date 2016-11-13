@@ -1,6 +1,7 @@
 This is a simple log of the hours spent on collabsnap.
 
 November 2016:
+* November 13 - 1h - tiled lightdark on server - informs tile participant of color
 * November 13 - 2h - tiled lightdark on server - server assigns participant to tile
 * November 13 - 1h - server message passing - polling can filter on message key
 * November 13 - 2h - server message passing - simple string messages, key and value
