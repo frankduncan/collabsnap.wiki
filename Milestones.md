@@ -2,6 +2,20 @@
 Each milestone is made up of the commit messages leading up to it.  Any commit that doesn't match a milestone item should either not exist, be bundled with one that does, or necessitate a change in the milestone list.
 
 ## 0.5 Leader/Follower models
+* [ ] tiled lightdark on server - server with tiles with three states
+* [ ] server message passing - simple string messages, key and value
+* [ ] server message passing - polling can filter on message key
+* [ ] tiled lightdark on server - tile participant registers self with server via message
+* [ ] tiled lightdark on server - server assigns participant to tile, random color chosen
+* [ ] server message passing - simple string messages with destination
+* [ ] tiled lightdark on server - informs tile participant of color
+* [ ] tiled lightdark on server - wander clone sent to tile currently over
+* [ ] tiled lightdark on server - wander clone not sent if tile currently over is unassigned to a participant (error message pops up)
+* [ ] tiled lightdark on server - wander clone coordinates mutated by server to send to right place on participant
+* [ ] tiled lightdark on server - wander clone wanders, gaining energy if on light, losing if on dark
+* [ ] tiled lightdark on server - wander clone goes back to server when touching boundary
+* [ ] tiled lightdark on server - wander clone sent to next tile with coordinates mutated
+
 * [ ] tiled lightdark on server - geographic multimodel first pass (no recovery from drops)
 * [ ] tiled lightdark - recovery from participants coming and going
 * [ ] tiled lightdark - recovery of leader
