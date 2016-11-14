@@ -2,12 +2,11 @@
 Each milestone is made up of the commit messages leading up to it.  Any commit that doesn't match a milestone item should either not exist, be bundled with one that does, or necessitate a change in the milestone list.
 
 ## 0.5 Leader/Follower models
-* [ ] tiled lightdark on server - server with tiles with three states
-* [ ] server message passing - simple string messages, key and value
-* [ ] server message passing - polling can filter on message key
-* [ ] tiled lightdark on server - tile participant registers self with server via message
-* [ ] tiled lightdark on server - server assigns participant to tile
-* [ ] tiled lightdark on server - informs tile participant of color
+* [x] tiled lightdark on server - server with tiles with three states - [490a03c](http://github.com/frankduncan/collabsnap/commit/490a03c)
+* [x] server message passing - simple string messages, key and value - [9a219dd](http://github.com/frankduncan/collabsnap/commit/9a219dd)
+* [x] server message passing - polling can filter on message key - [3748b30](http://github.com/frankduncan/collabsnap/commit/3748b30)
+* [x] tiled lightdark on server - server assigns participant to tile - [ab5736c](http://github.com/frankduncan/collabsnap/commit/ab5736c)
+* [x] tiled lightdark on server - informs tile participant of color - [e8eef92](http://github.com/frankduncan/collabsnap/commit/e8eef92)
 * [ ] tiled lightdark on server - wander clone sent to tile currently over
 * [ ] tiled lightdark on server - wander clone not sent if tile currently over is unassigned to a participant (error message pops up)
 * [ ] tiled lightdark on server - wander clone coordinates mutated by server to send to right place on participant
