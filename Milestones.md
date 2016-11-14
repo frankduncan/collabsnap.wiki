@@ -1,26 +1,26 @@
 # Milestones
 Each milestone is made up of the commit messages leading up to it.  Any commit that doesn't match a milestone item should either not exist, be bundled with one that does, or necessitate a change in the milestone list.
 
-## 0.5 Leader/Follower models
+## 0.5 Leader/Follower models Part 1
 * [x] tiled lightdark on server - server with tiles with three states - [490a03c](http://github.com/frankduncan/collabsnap/commit/490a03c)
 * [x] server message passing - simple string messages, key and value - [9a219dd](http://github.com/frankduncan/collabsnap/commit/9a219dd)
 * [x] server message passing - polling can filter on message key - [3748b30](http://github.com/frankduncan/collabsnap/commit/3748b30)
 * [x] tiled lightdark on server - server assigns participant to tile - [ab5736c](http://github.com/frankduncan/collabsnap/commit/ab5736c)
 * [x] tiled lightdark on server - informs tile participant of color - [e8eef92](http://github.com/frankduncan/collabsnap/commit/e8eef92)
+* [ ] tiled lightdark on server - wander clone coordinates mutated by server to send to right place on participant
 * [ ] tiled lightdark on server - wander clone sent to tile currently over
 * [ ] tiled lightdark on server - wander clone not sent if tile currently over is unassigned to a participant (error message pops up)
-* [ ] tiled lightdark on server - wander clone coordinates mutated by server to send to right place on participant
 * [ ] tiled lightdark on server - wander clone wanders, gaining energy if on light, losing if on dark
 * [ ] tiled lightdark on server - wander clone goes back to server when touching boundary
 * [ ] tiled lightdark on server - wander clone sent to next tile with coordinates mutated
-
 * [ ] tiled lightdark on server - geographic multimodel first pass (no recovery from drops)
+
+## 0.6 Leader/Follower models Part 2
 * [ ] tiled lightdark - recovery from participants coming and going
 * [ ] tiled lightdark - recovery of leader
 * [ ] server tracks variables with id/activity/group/role
 * [ ] tiled lightdark - leader watches variables tracked on server
 
-## 0.6 - Example of simple distributed topographical SNAP
 ## 0.7 - Client/Server architecture via models
 ## 0.8 - Example of client/server architecture
 ## 0.9 - Error handling and logging
