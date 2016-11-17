@@ -1,6 +1,7 @@
 This is a simple log of the hours spent on collabsnap.
 
 November 2016:
+* November 17 - .5h - tiled lightdark on server - wander clone gains energy on light, losing if on dark
 * November 17 - .5h - tiled lightdark on server - wander clone not sent if tile currently over is unassigned to a participant
 * November 17 - 1h - tiled lightdark on server - wander clone sent to tile currently over
 * November 17 - 2h - tiled lightdark on server - wander clone coordinates mutated by server
