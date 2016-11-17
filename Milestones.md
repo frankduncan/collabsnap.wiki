@@ -12,7 +12,8 @@ Each milestone is made up of the commit messages leading up to it.  Any commit t
 * [ ] tiled lightdark on server - wander clone not sent if tile currently over is unassigned to a participant
 * [ ] tiled lightdark on server - wander clone wanders on clients
 * [ ] tiled lightdark on server - wander clone gains energy on light, losing if on dark
-* [ ] tiled lightdark on server - wander clone goes back to server when touching boundary
+* [ ] tiled lightdark on server - wander clone goes back to server when touching boundary (use message to pass back coordinate information)
+* [ ] tiled lightdark on server - wander moves one step, bounces if applicable, then makes new determination about what to do
 * [ ] tiled lightdark on server - wander source on server moves if tile is unassigned
 * [ ] tiled lightdark on server - wander clone sent to next tile with coordinates mutated
 * [ ] tiled lightdark on server - geographic multimodel first pass (no recovery from drops)
