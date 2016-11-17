@@ -7,7 +7,7 @@ Each milestone is made up of the commit messages leading up to it.  Any commit t
 * [x] server message passing - polling can filter on message key - [3748b30](http://github.com/frankduncan/collabsnap/commit/3748b30)
 * [x] tiled lightdark on server - server assigns participant to tile - [ab5736c](http://github.com/frankduncan/collabsnap/commit/ab5736c)
 * [x] tiled lightdark on server - informs tile participant of color - [e8eef92](http://github.com/frankduncan/collabsnap/commit/e8eef92)
-* [ ] tiled lightdark on server - wander clone coordinates mutated by server to send to right place on participant
+* [ ] tiled lightdark on server - wander clone coordinates mutated by server
 * [ ] tiled lightdark on server - wander clone sent to tile currently over
 * [ ] tiled lightdark on server - wander clone not sent if tile currently over is unassigned to a participant (error message pops up)
 * [ ] tiled lightdark on server - wander clone wanders, gaining energy if on light, losing if on dark
