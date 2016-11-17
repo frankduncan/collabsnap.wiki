@@ -9,9 +9,11 @@ Each milestone is made up of the commit messages leading up to it.  Any commit t
 * [x] tiled lightdark on server - informs tile participant of color - [e8eef92](http://github.com/frankduncan/collabsnap/commit/e8eef92)
 * [ ] tiled lightdark on server - wander clone coordinates mutated by server
 * [ ] tiled lightdark on server - wander clone sent to tile currently over
-* [ ] tiled lightdark on server - wander clone not sent if tile currently over is unassigned to a participant (error message pops up)
-* [ ] tiled lightdark on server - wander clone wanders, gaining energy if on light, losing if on dark
+* [ ] tiled lightdark on server - wander clone not sent if tile currently over is unassigned to a participant
+* [ ] tiled lightdark on server - wander clone wanders on clients
+* [ ] tiled lightdark on server - wander clone gains energy on light, losing if on dark
 * [ ] tiled lightdark on server - wander clone goes back to server when touching boundary
+* [ ] tiled lightdark on server - wander source on server moves if tile is unassigned
 * [ ] tiled lightdark on server - wander clone sent to next tile with coordinates mutated
 * [ ] tiled lightdark on server - geographic multimodel first pass (no recovery from drops)
 
