@@ -1,6 +1,7 @@
 This is a simple log of the hours spent on collabsnap.
 
 November 2016:
+* November 18 - 1h - fixed some sync bugs
 * November 18 - 1h - tiled lightdark on server - tying it all together
 * November 18 - 1h - tiled lightdark on server - wander clone goes back to server when touching boundary
 * November 17 - .5h - tiled lightdark on server - wander clone gains energy on light, losing if on dark
