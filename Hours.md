@@ -1,6 +1,7 @@
 This is a simple log of the hours spent on collabsnap.
 
 November 2016:
+* November 18 - 1h - Review and presentation of work
 * November 18 - .5h - release and push to server
 * November 18 - 1h - fixed some sync bugs
 * November 18 - 1h - tiled lightdark on server - tying it all together
