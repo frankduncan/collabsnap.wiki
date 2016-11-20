@@ -4,6 +4,17 @@ This is the planned architecture of the prototype.
 
 A simple java server that can receive http requests.  It holds in memory the undistributed messages, and then pops them off the queue when requested.
 
+The server contains and persists to disk multiple activities, groups, and roles:
+
+* An activity is a predefined set of snap files attached to roles
+* A group is a running activity
+* A role is a member of an activity that's associated with a snap file
+
+Two kinds of messages can be sent via the server:
+
+* Simple key/value pair messages
+* Sprites
+
 Error checking that is not done includes, but should probably be fixed after the prototype:
 
 * Ensuring messages receive destinations
@@ -21,6 +32,8 @@ Features that may be of interest after prototype:
 # Client
 
 A library to enable SNAP programs to send and receive messages.  When loaded, a daemon sprite that manages the connections is built.  That sprite provides functions that take sprites as arguments, sending them to the server and destroying them locally.  It also has a polling mechanism that will create sprites in the local world.  This mechanism includes a potential description of what sprites are acceptable to this world.
+
+The library also supports sending and receiving simple key/value pair messages, and filtering on them.
 
 Error checking that is not included:
 
