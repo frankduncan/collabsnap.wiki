@@ -1,5 +1,10 @@
 This is a simple log of the hours spent on collabsnap.
 
+January 2017:
+* January 8 - 1h - planning lightdark on server revamp
+
+---- BILLING SENT IN AT THIS TIME
+
 November 2016:
 * November 18 - 1h - Review and presentation of work
 * November 18 - .5h - release and push to server
