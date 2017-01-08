@@ -2,14 +2,29 @@
 Each milestone is made up of the commit messages leading up to it.  Any commit that doesn't match a milestone item should either not exist, be bundled with one that does, or necessitate a change in the milestone list.
 
 ## 0.6 Leader/Follower models Part 2
+* [ ] collabsnap poll made for one central place (usually in stage)
+* [ ] collabsnap library uses add-listener to add polling listeners, returns a listener handle for removal
+* [ ] collabsnap library uses remove-listener to remove listeners
+* [ ] collabsnap listener has a tuple of a filter/callback
+* [ ] collabsnap poll sends all filters per single poll
+* [ ] collabsnap sprite create functions deliver the sprites to a block so multiple things can be done with it
+* [ ] collabsnap poll deletes all listeners upon startup
+* [ ] create collabsnap topography library
+* [ ] collabsnap topography - convert-to-unit - converts current coordinates to the unit vector
+* [ ] collabsnap topography - convert-to-stage - converts unit vector to stage coordinates
+* [ ] tiled lightdark on server - update code to use next to border rather than wonky check
+* [ ] tiled lightdark on server - update code to use new polling code
+* [ ] tiled lightdark on server - update code to use collabsnap topography
+
+## 0.7 Leader/Follower models Part 3
 * [ ] tiled lightdark - recovery from participants coming and going
 * [ ] tiled lightdark - recovery of leader
 * [ ] server tracks variables with id/activity/group/role
 * [ ] tiled lightdark - leader watches variables tracked on server
 
-## 0.7 - Client/Server architecture via models
-## 0.8 - Example of client/server architecture
-## 0.9 - Error handling and logging
+## 0.8 - Client/Server architecture via models
+## 0.9 - Example of client/server architecture
+## 0.10 - Error handling and logging
 ## 1.0 - Prototype complete
 ## 1.1 - Browser only server
 
