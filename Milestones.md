@@ -5,10 +5,9 @@ Each milestone is made up of the commit messages leading up to it.  Any commit t
 * [ ] collabsnap poll made for one central place (usually in stage)
 * [ ] collabsnap library uses add-listener to add polling listeners, returns a listener handle for removal
 * [ ] collabsnap library uses remove-listener to remove listeners
-* [ ] collabsnap listener has a tuple of a filter/callback
-* [ ] collabsnap poll sends all filters per single poll
-* [ ] collabsnap sprite create functions deliver the sprites to a block so multiple things can be done with it
-* [ ] collabsnap poll deletes all listeners upon startup
+* [ ] collabsnap sprite create functions are blocks that can take in sprite xmls
+* [ ] collabsnap server updated to handle multiple listeners
+* [ ] lightdark basic - updated to use new polling system
 * [ ] create collabsnap topography library
 * [ ] collabsnap topography - convert-to-unit - converts current coordinates to the unit vector
 * [ ] collabsnap topography - convert-to-stage - converts unit vector to stage coordinates
