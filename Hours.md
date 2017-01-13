@@ -1,13 +1,14 @@
 This is a simple log of the hours spent on collabsnap.
 
 January 2017:
-* January 7 - 2h - create collabsnap topography library
-* January 6 - 1h - lightdark basic - updated to use new polling system
-* January 6 - 2h -  collabsnap server updated to handle multiple listener
-* January 6 - 0.5h - collabsnap sprite create functions are blocks that can take in sprite xmls
-* January 6 - 0.5h -  collabsnap library uses remove-listener to remove listeners
-* January 6 - 1h - collabsnap library uses add-listener to add polling listeners, returns a listener handle for removal
-* January 6 - 1h -  collabsnap poll made for one central place
+* January 13 - 2h - tiled lightdark on server - use clones and new polling for registration
+* January 12 - 2h - create collabsnap topography library
+* January 11 - 1h - lightdark basic - updated to use new polling system
+* January 11 - 2h -  collabsnap server updated to handle multiple listener
+* January 11 - 0.5h - collabsnap sprite create functions are blocks that can take in sprite xmls
+* January 11 - 0.5h -  collabsnap library uses remove-listener to remove listeners
+* January 11 - 1h - collabsnap library uses add-listener to add polling listeners, returns a listener handle for removal
+* January 11 - 1h -  collabsnap poll made for one central place
 * January 8 - 1h - planning lightdark on server revamp
 
 ---- BILLING SENT IN AT THIS TIME
