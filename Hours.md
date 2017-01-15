@@ -1,6 +1,7 @@
 This is a simple log of the hours spent on collabsnap.
 
 January 2017:
+* January 13 - 2h - tiled lightdark on server - update wander to use new polling and topography
 * January 13 - 2h - tiled lightdark on server - use clones and new polling for registration
 * January 12 - 2h - create collabsnap topography library
 * January 11 - 1h - lightdark basic - updated to use new polling system
