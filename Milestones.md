@@ -1,20 +1,6 @@
 # Milestones
 Each milestone is made up of the commit messages leading up to it.  Any commit that doesn't match a milestone item should either not exist, be bundled with one that does, or necessitate a change in the milestone list.
 
-## 0.6 Leader/Follower models Part 2
-* [ ] collabsnap poll made for one central place (usually in stage)
-* [ ] collabsnap library uses add-listener to add polling listeners, returns a listener handle for removal
-* [ ] collabsnap library uses remove-listener to remove listeners
-* [ ] collabsnap sprite create functions are blocks that can take in sprite xmls
-* [ ] collabsnap server updated to handle multiple listeners
-* [ ] lightdark basic - updated to use new polling system
-* [ ] create collabsnap topography library
-* [ ] collabsnap topography - convert-to-unit - converts current coordinates to the unit vector
-* [ ] collabsnap topography - convert-to-stage - converts unit vector to stage coordinates
-* [ ] tiled lightdark on server - update code to use next to border rather than wonky check
-* [ ] tiled lightdark on server - update code to use new polling code
-* [ ] tiled lightdark on server - update code to use collabsnap topography
-
 ## 0.7 Leader/Follower models Part 3
 * [ ] tiled lightdark - recovery from participants coming and going
 * [ ] tiled lightdark - recovery of leader
@@ -28,6 +14,19 @@ Each milestone is made up of the commit messages leading up to it.  Any commit t
 ## 1.1 - Browser only server
 
 # Changelog
+
+## [0.6 Leader/Follower models Part 2](https://github.com/frankduncan/collabsnap/releases/tag/0.6)
+* [x] Update readme - [c48debb](http://github.com/frankduncan/collabsnap/commit/c48debb)
+* [x] collabsnap poll made for one central place - [eeae793](http://github.com/frankduncan/collabsnap/commit/eeae793)
+* [x] collabsnap library uses add-listener to add polling listeners, returns a listener handle for removal - [1027781](http://github.com/frankduncan/collabsnap/commit/1027781)
+* [x] collabsnap library uses remove-listener to remove listeners - [85d5176](http://github.com/frankduncan/collabsnap/commit/85d5176)
+* [x] collabsnap sprite create functions are blocks that can take in sprite xmls - [bfe8fe9](http://github.com/frankduncan/collabsnap/commit/bfe8fe9)
+* [x] collabsnap server updated to handle multiple listener - [602d16f](http://github.com/frankduncan/collabsnap/commit/602d16f)
+* [x] lightdark basic - updated to use new polling system - [c5b7e4b](http://github.com/frankduncan/collabsnap/commit/c5b7e4b)
+* [x] add topography library - [2257c18](http://github.com/frankduncan/collabsnap/commit/2257c18)
+* [x] tiled lightdark on server - use clones and new polling for registration - [b57956d](http://github.com/frankduncan/collabsnap/commit/b57956d)
+* [x] tiled lightdark on server - use topography library - [d862c98](http://github.com/frankduncan/collabsnap/commit/d862c98)
+* [x] Update docs for release - [9cd436e](http://github.com/frankduncan/collabsnap/commit/9cd436e)
 
 ## [0.5 Leader/Follower models Part 1](https://github.com/frankduncan/collabsnap/releases/tag/0.5)
 * [x] tiled lightdark on server - server with tiles with three states - [490a03c](http://github.com/frankduncan/collabsnap/commit/490a03c)
