@@ -1,5 +1,8 @@
 This is a simple log of the hours spent on collabsnap.
 
+April 2017:
+* April 28 - 1h - Plannign session, and Riverhill - add solo
+
 January 2017:
 * January 24 - 2h - tiled lightdark on server - fix bugs, update docs, release
 * January 14 - 2h - tiled lightdark on server - update wander to use new polling and topography
