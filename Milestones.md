@@ -1,15 +1,22 @@
 # Milestones
 Each milestone is made up of the commit messages leading up to it.  Any commit that doesn't match a milestone item should either not exist, be bundled with one that does, or necessitate a change in the milestone list.
 
-## 0.7 Leader/Follower models Part 3
+## 0.7 Eco Riverhill model
+
+* [ ] Riverhill - add solo
+* [ ] Riverhill - create right model, for rabbits
+* [ ] Riverhill - create left model, for wolves
+* [ ] Riverhill - connect models
+
+## 0.8 Leader/Follower models Part 3
 * [ ] tiled lightdark - recovery from participants coming and going
 * [ ] tiled lightdark - recovery of leader
 * [ ] server tracks variables with id/activity/group/role
 * [ ] tiled lightdark - leader watches variables tracked on server
 
-## 0.8 - Client/Server architecture via models
-## 0.9 - Example of client/server architecture
-## 0.10 - Error handling and logging
+## 0.9 - Client/Server architecture via models
+## 0.10 - Example of client/server architecture
+## 0.11 - Error handling and logging
 ## 1.0 - Prototype complete
 ## 1.1 - Browser only server
 
