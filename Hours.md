@@ -1,6 +1,10 @@
 This is a simple log of the hours spent on collabsnap.
 
+May 2017:
+* May 1 - 1.5h - Riverhill - collabsnap-ify rabbit wolf models, testing
+
 April 2017:
+* April 30 - 1h - Riverhill - collabsnap-ify rabbit/wolf models
 * April 30 - 0.5h - Riverhill - split model into rabbit/wolf models
 * April 28 - 1h - Planning session, and Riverhill - add solo
 
