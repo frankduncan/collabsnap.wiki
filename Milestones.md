@@ -7,6 +7,13 @@ Each milestone is made up of the commit messages leading up to it.  Any commit t
 * [ ] Riverhill - create right model, for rabbits
 * [ ] Riverhill - create left model, for wolves
 * [ ] Riverhill - connect models
+* [ ] topography - touching - based on distance, not pixels (does improve speed?)
+* [ ] Riverhill - solo - update touching a test
+* [ ] Riverhill - update right/left - update touching a test
+* [ ] server has integer variables: activity/group/<var>
+* [ ] collabsnap listener for variable
+* [ ] collabsnap increment/decrement/set of server variable
+
 
 ## 0.8 Leader/Follower models Part 3
 * [ ] tiled lightdark - recovery from participants coming and going
