@@ -1,6 +1,9 @@
 This is a simple log of the hours spent on collabsnap.
 
 May 2017:
+* May 26 - 1h - topography-touching
+* May 27 - 2h - topography-touching
+* May 28 - 2h - topography-touching
 * May 19 - 1h - topography-touching
 * May 10 - 2h - Planning and research
 * May 6 - 1h - Bug Fix - set clone origin name to fix touching
