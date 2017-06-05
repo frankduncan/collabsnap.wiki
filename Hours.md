@@ -1,5 +1,8 @@
 This is a simple log of the hours spent on collabsnap.
 
+June 2017:
+* Jun 5 - 2h - server has integer variables: activity/group/
+
 May 2017:
 * May 26 - 1h - topography-touching
 * May 27 - 2h - topography-touching
